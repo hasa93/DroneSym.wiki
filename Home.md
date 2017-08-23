@@ -1,4 +1,4 @@
-### DroneSym Description
+### Description
 
 DroneSym is a web application that allows users to create simulated drones and monitor them with real time controlling. The users can create drone groups assign it to specific users and visualize drones on a map.
 
